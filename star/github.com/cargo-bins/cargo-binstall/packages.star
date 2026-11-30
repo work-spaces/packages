@@ -22,6 +22,7 @@ load("v1.10.10.star", platforms_v1_10_10_star = "platforms")
 load("v1.17.7.star", platforms_v1_17_7_star = "platforms")
 load("v1.16.3.star", platforms_v1_16_3_star = "platforms")
 load("v1.11.1.star", platforms_v1_11_1_star = "platforms")
+load("v1.29.0.star", platforms_v1_29_0_star = "platforms")
 load("v1.17.4.star", platforms_v1_17_4_star = "platforms")
 load("v1.16.0.star", platforms_v1_16_0_star = "platforms")
 load("v1.18.1.star", platforms_v1_18_1_star = "platforms")
@@ -73,6 +74,7 @@ packages = {
     "v1.17.7": platforms_v1_17_7_star,
     "v1.16.3": platforms_v1_16_3_star,
     "v1.11.1": platforms_v1_11_1_star,
+    "v1.29.0": platforms_v1_29_0_star,
     "v1.17.4": platforms_v1_17_4_star,
     "v1.16.0": platforms_v1_16_0_star,
     "v1.18.1": platforms_v1_18_1_star,

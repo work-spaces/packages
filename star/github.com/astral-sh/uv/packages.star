@@ -21,6 +21,7 @@ load("0.6.12.star", platforms_0_6_12_star = "platforms")
 load("0.5.14.star", platforms_0_5_14_star = "platforms")
 load("0.11.5.star", platforms_0_11_5_star = "platforms")
 load("0.12.0.star", platforms_0_12_0_star = "platforms")
+load("0.13.10.star", platforms_0_13_10_star = "platforms")
 load("0.7.13.star", platforms_0_7_13_star = "platforms")
 load("0.5.18.star", platforms_0_5_18_star = "platforms")
 load("0.9.17.star", platforms_0_9_17_star = "platforms")
@@ -94,6 +95,7 @@ packages = {
     "0.5.14": platforms_0_5_14_star,
     "0.11.5": platforms_0_11_5_star,
     "0.12.0": platforms_0_12_0_star,
+    "0.13.10": platforms_0_13_10_star,
     "0.7.13": platforms_0_7_13_star,
     "0.5.18": platforms_0_5_18_star,
     "0.9.17": platforms_0_9_17_star,

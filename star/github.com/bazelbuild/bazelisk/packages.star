@@ -1,5 +1,6 @@
 """star/github.com/bazelbuild/bazelisk packages"""
 
+load("v1.31.0.star", platforms_v1_31_0_star = "platforms")
 load("v1.27.0.star", platforms_v1_27_0_star = "platforms")
 load("v1.29.0.star", platforms_v1_29_0_star = "platforms")
 load("v1.25.0.star", platforms_v1_25_0_star = "platforms")
@@ -13,6 +14,7 @@ load("v1.24.0.star", platforms_v1_24_0_star = "platforms")
 
 
 packages = {
+    "v1.31.0": platforms_v1_31_0_star,
     "v1.27.0": platforms_v1_27_0_star,
     "v1.29.0": platforms_v1_29_0_star,
     "v1.25.0": platforms_v1_25_0_star,
