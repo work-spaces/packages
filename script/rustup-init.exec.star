@@ -20,11 +20,11 @@ load(
 )
 load("//@star/prelude/exec/sys.star", "sys_exit")
 
-def _run_update(folder: str, command: str) -> bool:
+def _run_update(folder: str, command: str, args: list[str]) -> bool:
     log_info("Running {} update in {}".format(command, folder))
     result = process_run(process_options(
         command,
-        args = ["update"],
+        args = args,
         cwd = folder,
         stdout = process_stdout_inherit(),
         stderr = process_stderr_inherit(),
@@ -55,8 +55,8 @@ def main() -> int:
             failed = True
             continue
 
-        rustup_succeeded = _run_update(folder, "rustup")
-        cargo_succeeded = _run_update(folder, "cargo")
+        rustup_succeeded = _run_update(folder, "rustup", ["update", "--no-self-update"])
+        cargo_succeeded = _run_update(folder, "cargo", ["update"])
         if not rustup_succeeded or not cargo_succeeded:
             failed = True
 
